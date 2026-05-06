@@ -1,0 +1,193 @@
+{
+  "sources": [
+    {
+      "name": "python_exceptions",
+      "base_url": "https://docs.python.org/3/library/exceptions.html",
+      "allowed_domains": ["docs.python.org"],
+      "language": "python",
+      "framework": "python_stdlib",
+      "category": "exceptions",
+      "max_pages": 20
+    },
+    {
+      "name": "fastapi_errors",
+      "base_url": "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+      "allowed_domains": ["fastapi.tiangolo.com"],
+      "language": "python",
+      "framework": "fastapi",
+      "category": "backend_errors",
+      "max_pages": 20
+    },
+    {
+      "name": "django_docs",
+      "base_url": "https://docs.djangoproject.com/en/stable/topics/http/views/",
+      "allowed_domains": ["docs.djangoproject.com"],
+      "language": "python",
+      "framework": "django",
+      "category": "backend_framework",
+      "max_pages": 20
+    },
+    {
+      "name": "flask_docs",
+      "base_url": "https://flask.palletsprojects.com/en/stable/errorhandling/",
+      "allowed_domains": ["flask.palletsprojects.com"],
+      "language": "python",
+      "framework": "flask",
+      "category": "backend_framework",
+      "max_pages": 20
+    },
+    {
+      "name": "java_exceptions",
+      "base_url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/",
+      "allowed_domains": ["docs.oracle.com"],
+      "language": "java",
+      "framework": "java_stdlib",
+      "category": "exceptions",
+      "max_pages": 20
+    },
+    {
+      "name": "spring_boot_docs",
+      "base_url": "https://docs.spring.io/spring-boot/reference/features/logging.html",
+      "allowed_domains": ["docs.spring.io"],
+      "language": "java",
+      "framework": "spring_boot",
+      "category": "backend_framework",
+      "max_pages": 20
+    },
+    {
+      "name": "javascript_errors",
+      "base_url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors",
+      "allowed_domains": ["developer.mozilla.org"],
+      "language": "javascript",
+      "framework": "javascript_stdlib",
+      "category": "exceptions",
+      "max_pages": 20
+    },
+    {
+      "name": "typescript_docs",
+      "base_url": "https://www.typescriptlang.org/docs/",
+      "allowed_domains": ["typescriptlang.org"],
+      "language": "typescript",
+      "framework": "typescript",
+      "category": "language_docs",
+      "max_pages": 20
+    },
+    {
+      "name": "react_docs",
+      "base_url": "https://react.dev/learn",
+      "allowed_domains": ["react.dev"],
+      "language": "javascript",
+      "framework": "react",
+      "category": "frontend_framework",
+      "max_pages": 20
+    },
+    {
+      "name": "nodejs_errors",
+      "base_url": "https://nodejs.org/api/errors.html",
+      "allowed_domains": ["nodejs.org"],
+      "language": "javascript",
+      "framework": "nodejs",
+      "category": "backend_errors",
+      "max_pages": 20
+    },
+    {
+      "name": "cpp_docs",
+      "base_url": "https://cplusplus.com/reference/stdexcept/",
+      "allowed_domains": ["cplusplus.com"],
+      "language": "cpp",
+      "framework": "cpp_stdlib",
+      "category": "exceptions",
+      "max_pages": 20
+    },
+    {
+      "name": "golang_docs",
+      "base_url": "https://go.dev/doc/",
+      "allowed_domains": ["go.dev"],
+      "language": "go",
+      "framework": "golang",
+      "category": "language_docs",
+      "max_pages": 20
+    },
+    {
+      "name": "rust_docs",
+      "base_url": "https://doc.rust-lang.org/book/",
+      "allowed_domains": ["doc.rust-lang.org"],
+      "language": "rust",
+      "framework": "rust",
+      "category": "language_docs",
+      "max_pages": 20
+    },
+    {
+      "name": "docker_troubleshooting",
+      "base_url": "https://docs.docker.com/engine/",
+      "allowed_domains": ["docs.docker.com"],
+      "language": "devops",
+      "framework": "docker",
+      "category": "troubleshooting",
+      "max_pages": 20
+    },
+    {
+      "name": "kubernetes_debugging",
+      "base_url": "https://kubernetes.io/docs/tasks/debug/",
+      "allowed_domains": ["kubernetes.io"],
+      "language": "devops",
+      "framework": "kubernetes",
+      "category": "troubleshooting",
+      "max_pages": 20
+    },
+    {
+      "name": "terraform_docs",
+      "base_url": "https://developer.hashicorp.com/terraform/docs",
+      "allowed_domains": ["developer.hashicorp.com"],
+      "language": "devops",
+      "framework": "terraform",
+      "category": "infrastructure",
+      "max_pages": 20
+    },
+    {
+      "name": "jenkins_docs",
+      "base_url": "https://www.jenkins.io/doc/",
+      "allowed_domains": ["jenkins.io"],
+      "language": "devops",
+      "framework": "jenkins",
+      "category": "ci_cd",
+      "max_pages": 20
+    },
+    {
+      "name": "nginx_docs",
+      "base_url": "https://nginx.org/en/docs/",
+      "allowed_domains": ["nginx.org"],
+      "language": "devops",
+      "framework": "nginx",
+      "category": "web_server",
+      "max_pages": 20
+    },
+    {
+      "name": "linux_man_pages",
+      "base_url": "https://man7.org/linux/man-pages/",
+      "allowed_domains": ["man7.org"],
+      "language": "linux",
+      "framework": "linux",
+      "category": "system_debugging",
+      "max_pages": 20
+    },
+    {
+      "name": "aws_docs",
+      "base_url": "https://docs.aws.amazon.com/",
+      "allowed_domains": ["docs.aws.amazon.com"],
+      "language": "cloud",
+      "framework": "aws",
+      "category": "cloud_infrastructure",
+      "max_pages": 20
+    },
+    {
+      "name": "gcp_docs",
+      "base_url": "https://cloud.google.com/docs",
+      "allowed_domains": ["cloud.google.com"],
+      "language": "cloud",
+      "framework": "gcp",
+      "category": "cloud_infrastructure",
+      "max_pages": 20
+    }
+  ]
+}

@@ -3,7 +3,7 @@ from app.utils.parser import extract_json
 
 LM_STUDIO_URL = 'http://localhost:1234/v1/chat/completions'
 
-def extract_errot_info(log: str):
+def extract_error_info(log: str):
     prompt=f"""
     Extract the following from the error log:
     - error_type
